@@ -1,0 +1,6 @@
+{
+  "name": "EstateFlow CRM",
+  "description": "Mobile-first Real Estate CRM for leads management, instant call bridge simulation, property sharing, attendance track, and social posts planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
